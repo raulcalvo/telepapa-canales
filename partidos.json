@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": 1795938150091,
+ "actualizado": 1795984908887,
  "fuente": "football-data.org",
  "fuenteWeb": "https://www.football-data.org",
  "partidos": [
@@ -16,7 +16,7 @@
    "escudoLocal": "https://crests.football-data.org/95.png",
    "escudoVisitante": "https://crests.football-data.org/79.png",
    "jornada": 14,
-   "estado": "TIMED"
+   "estado": "FINISHED"
   },
   {
    "id": "fd_564766",
@@ -30,7 +30,7 @@
    "escudoLocal": "https://crests.football-data.org/560.png",
    "escudoVisitante": "https://crests.football-data.org/81.png",
    "jornada": 14,
-   "estado": "TIMED"
+   "estado": "FINISHED"
   },
   {
    "id": "fd_564758",
@@ -44,7 +44,7 @@
    "escudoLocal": "https://crests.football-data.org/558.png",
    "escudoVisitante": "https://crests.football-data.org/94.png",
    "jornada": 14,
-   "estado": "TIMED"
+   "estado": "FINISHED"
   },
   {
    "id": "fd_564764",
@@ -58,7 +58,7 @@
    "escudoLocal": "https://crests.football-data.org/92.png",
    "escudoVisitante": "https://crests.football-data.org/559.png",
    "jornada": 14,
-   "estado": "TIMED"
+   "estado": "IN_PLAY"
   },
   {
    "id": "fd_564763",
