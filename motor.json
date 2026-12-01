@@ -1,27 +1,9 @@
 {
  "version": 1,
- "actualizado": 1795984909879,
+ "actualizado": 1796092682116,
  "fuente": "F1 Calendar",
  "fuenteWeb": "https://www.f1calendar.com",
  "eventos": [
-  {
-   "id": "mt_motogp_2026_22_race",
-   "codigo": "MOTOGP",
-   "competicion": "MotoGP",
-   "inicio": 1795957200000,
-   "duracion": 60,
-   "titulo": "GP de Valencia · Carrera",
-   "provisional": false
-  },
-  {
-   "id": "mt_f1_2026_22_gp",
-   "codigo": "F1",
-   "competicion": "Fórmula 1",
-   "inicio": 1795968000000,
-   "duracion": 120,
-   "titulo": "GP de Catar · Carrera",
-   "provisional": false
-  },
   {
    "id": "mt_f1_2026_23_qualifying",
    "codigo": "F1",

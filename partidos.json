@@ -1,23 +1,9 @@
 {
  "version": 1,
- "actualizado": 1796028189673,
+ "actualizado": 1796092681632,
  "fuente": "football-data.org",
  "fuenteWeb": "https://www.football-data.org",
  "partidos": [
-  {
-   "id": "fd_564763",
-   "codigo": "PD",
-   "competicion": "LaLiga",
-   "inicio": 1796068800000,
-   "local": "Espanyol",
-   "visitante": "Getafe",
-   "localId": 80,
-   "visitanteId": 82,
-   "escudoLocal": "https://crests.football-data.org/80.png",
-   "escudoVisitante": "https://crests.football-data.org/82.png",
-   "jornada": 14,
-   "estado": "TIMED"
-  },
   {
    "id": "fd_564855",
    "codigo": "PD",
@@ -169,6 +155,20 @@
    "visitanteId": 90,
    "escudoLocal": "https://crests.football-data.org/78.png",
    "escudoVisitante": "https://crests.football-data.org/90.png",
+   "jornada": 15,
+   "estado": "TIMED"
+  },
+  {
+   "id": "fd_564769",
+   "codigo": "PD",
+   "competicion": "LaLiga",
+   "inicio": 1796673600000,
+   "local": "Sevilla FC",
+   "visitante": "Málaga",
+   "localId": 559,
+   "visitanteId": 84,
+   "escudoLocal": "https://crests.football-data.org/559.png",
+   "escudoVisitante": "https://crests.football-data.org/84.png",
    "jornada": 15,
    "estado": "TIMED"
   }
