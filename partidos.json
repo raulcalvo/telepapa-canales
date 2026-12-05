@@ -1,23 +1,9 @@
 {
  "version": 1,
- "actualizado": 1796417979822,
+ "actualizado": 1796457801031,
  "fuente": "football-data.org",
  "fuenteWeb": "https://www.football-data.org",
  "partidos": [
-  {
-   "id": "fd_564770",
-   "codigo": "PD",
-   "competicion": "LaLiga",
-   "inicio": 1796414400000,
-   "local": "Alavés",
-   "visitante": "Espanyol",
-   "localId": 263,
-   "visitanteId": 80,
-   "escudoLocal": "https://crests.football-data.org/263.png",
-   "escudoVisitante": "https://crests.football-data.org/80.png",
-   "jornada": 15,
-   "estado": "IN_PLAY"
-  },
   {
    "id": "fd_564772",
    "codigo": "PD",
@@ -173,6 +159,20 @@
    "estado": "TIMED"
   },
   {
+   "id": "fd_575418",
+   "codigo": "CL",
+   "competicion": "Champions League",
+   "inicio": 1796760000000,
+   "local": "Napoli",
+   "visitante": "Club Brugge",
+   "localId": 113,
+   "visitanteId": 851,
+   "escudoLocal": "https://crests.football-data.org/113.png",
+   "escudoVisitante": "https://crests.football-data.org/851.png",
+   "jornada": 6,
+   "estado": "TIMED"
+  },
+  {
    "id": "fd_575420",
    "codigo": "CL",
    "competicion": "Champions League",
@@ -201,16 +201,16 @@
    "estado": "TIMED"
   },
   {
-   "id": "fd_575418",
+   "id": "fd_575419",
    "codigo": "CL",
    "competicion": "Champions League",
    "inicio": 1796760000000,
-   "local": "Napoli",
-   "visitante": "Club Brugge",
-   "localId": 113,
-   "visitanteId": 851,
-   "escudoLocal": "https://crests.football-data.org/113.png",
-   "escudoVisitante": "https://crests.football-data.org/851.png",
+   "local": "Roma",
+   "visitante": "Sporting CP",
+   "localId": 100,
+   "visitanteId": 498,
+   "escudoLocal": "https://crests.football-data.org/100.png",
+   "escudoVisitante": "https://crests.football-data.org/498.png",
    "jornada": 6,
    "estado": "TIMED"
   },
@@ -253,20 +253,6 @@
    "visitanteId": 930,
    "escudoLocal": "https://crests.football-data.org/5.png",
    "escudoVisitante": "https://crests.football-data.org/930.png",
-   "jornada": 6,
-   "estado": "TIMED"
-  },
-  {
-   "id": "fd_575419",
-   "codigo": "CL",
-   "competicion": "Champions League",
-   "inicio": 1796760000000,
-   "local": "Roma",
-   "visitante": "Sporting CP",
-   "localId": 100,
-   "visitanteId": 498,
-   "escudoLocal": "https://crests.football-data.org/100.png",
-   "escudoVisitante": "https://crests.football-data.org/498.png",
    "jornada": 6,
    "estado": "TIMED"
   },
@@ -369,6 +355,20 @@
    "estado": "TIMED"
   },
   {
+   "id": "fd_575295",
+   "codigo": "CL",
+   "competicion": "Champions League",
+   "inicio": 1796846400000,
+   "local": "Liverpool",
+   "visitante": "Porto",
+   "localId": 64,
+   "visitanteId": 503,
+   "escudoLocal": "https://crests.football-data.org/64.png",
+   "escudoVisitante": "https://crests.football-data.org/503.png",
+   "jornada": 6,
+   "estado": "TIMED"
+  },
+  {
    "id": "fd_575317",
    "codigo": "CL",
    "competicion": "Champions League",
@@ -397,17 +397,17 @@
    "estado": "TIMED"
   },
   {
-   "id": "fd_575295",
-   "codigo": "CL",
-   "competicion": "Champions League",
-   "inicio": 1796846400000,
-   "local": "Liverpool",
-   "visitante": "Porto",
-   "localId": 64,
-   "visitanteId": 503,
-   "escudoLocal": "https://crests.football-data.org/64.png",
-   "escudoVisitante": "https://crests.football-data.org/503.png",
-   "jornada": 6,
+   "id": "fd_564783",
+   "codigo": "PD",
+   "competicion": "LaLiga",
+   "inicio": 1797019200000,
+   "local": "Elche",
+   "visitante": "Sevilla FC",
+   "localId": 285,
+   "visitanteId": 559,
+   "escudoLocal": "https://crests.football-data.org/285.png",
+   "escudoVisitante": "https://crests.football-data.org/559.png",
+   "jornada": 16,
    "estado": "TIMED"
   }
  ]
