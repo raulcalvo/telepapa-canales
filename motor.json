@@ -1,18 +1,9 @@
 {
  "version": 1,
- "actualizado": 1796092682116,
+ "actualizado": 1796589803652,
  "fuente": "F1 Calendar",
  "fuenteWeb": "https://www.f1calendar.com",
  "eventos": [
-  {
-   "id": "mt_f1_2026_23_qualifying",
-   "codigo": "F1",
-   "competicion": "Fórmula 1",
-   "inicio": 1796479200000,
-   "duracion": 60,
-   "titulo": "GP de Abu Dabi · Clasificación",
-   "provisional": false
-  },
   {
    "id": "mt_f1_2026_23_gp",
    "codigo": "F1",
