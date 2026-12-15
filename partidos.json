@@ -1,23 +1,9 @@
 {
  "version": 1,
- "actualizado": 1797258723212,
+ "actualizado": 1797343832244,
  "fuente": "football-data.org",
  "fuenteWeb": "https://www.football-data.org",
  "partidos": [
-  {
-   "id": "fd_564778",
-   "codigo": "PD",
-   "competicion": "LaLiga",
-   "inicio": 1797278400000,
-   "local": "Espanyol",
-   "visitante": "Celta",
-   "localId": 80,
-   "visitanteId": 558,
-   "escudoLocal": "https://crests.football-data.org/80.png",
-   "escudoVisitante": "https://crests.football-data.org/558.png",
-   "jornada": 16,
-   "estado": "TIMED"
-  },
   {
    "id": "fd_564797",
    "codigo": "PD",
@@ -103,20 +89,6 @@
    "estado": "TIMED"
   },
   {
-   "id": "fd_564789",
-   "codigo": "PD",
-   "competicion": "LaLiga",
-   "inicio": 1797787800000,
-   "local": "Getafe",
-   "visitante": "Levante",
-   "localId": 82,
-   "visitanteId": 88,
-   "escudoLocal": "https://crests.football-data.org/82.png",
-   "escudoVisitante": "https://crests.football-data.org/88.png",
-   "jornada": 17,
-   "estado": "TIMED"
-  },
-  {
    "id": "fd_564790",
    "codigo": "PD",
    "competicion": "LaLiga",
@@ -131,6 +103,20 @@
    "estado": "TIMED"
   },
   {
+   "id": "fd_564789",
+   "codigo": "PD",
+   "competicion": "LaLiga",
+   "inicio": 1797787800000,
+   "local": "Getafe",
+   "visitante": "Levante",
+   "localId": 82,
+   "visitanteId": 88,
+   "escudoLocal": "https://crests.football-data.org/82.png",
+   "escudoVisitante": "https://crests.football-data.org/88.png",
+   "jornada": 17,
+   "estado": "TIMED"
+  },
+  {
    "id": "fd_564796",
    "codigo": "PD",
    "competicion": "LaLiga",
@@ -141,6 +127,20 @@
    "visitanteId": 86,
    "escudoLocal": "https://crests.football-data.org/560.png",
    "escudoVisitante": "https://crests.football-data.org/86.png",
+   "jornada": 17,
+   "estado": "TIMED"
+  },
+  {
+   "id": "fd_564788",
+   "codigo": "PD",
+   "competicion": "LaLiga",
+   "inicio": 1797883200000,
+   "local": "Athletic",
+   "visitante": "Real Betis",
+   "localId": 77,
+   "visitanteId": 90,
+   "escudoLocal": "https://crests.football-data.org/77.png",
+   "escudoVisitante": "https://crests.football-data.org/90.png",
    "jornada": 17,
    "estado": "TIMED"
   }
