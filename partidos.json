@@ -1,65 +1,9 @@
 {
  "version": 1,
- "actualizado": 1797715777842,
+ "actualizado": 1797743963305,
  "fuente": "football-data.org",
  "fuenteWeb": "https://www.football-data.org",
  "partidos": [
-  {
-   "id": "fd_564797",
-   "codigo": "PD",
-   "competicion": "LaLiga",
-   "inicio": 1797685200000,
-   "local": "Sevilla FC",
-   "visitante": "Santander",
-   "localId": 559,
-   "visitanteId": 5335,
-   "escudoLocal": "https://crests.football-data.org/559.png",
-   "escudoVisitante": "https://crests.football-data.org/5335.png",
-   "jornada": 17,
-   "estado": "FINISHED"
-  },
-  {
-   "id": "fd_564791",
-   "codigo": "PD",
-   "competicion": "LaLiga",
-   "inicio": 1797693300000,
-   "local": "Valencia",
-   "visitante": "Espanyol",
-   "localId": 95,
-   "visitanteId": 80,
-   "escudoLocal": "https://crests.football-data.org/95.png",
-   "escudoVisitante": "https://crests.football-data.org/80.png",
-   "jornada": 17,
-   "estado": "FINISHED"
-  },
-  {
-   "id": "fd_564792",
-   "codigo": "PD",
-   "competicion": "LaLiga",
-   "inicio": 1797701400000,
-   "local": "Osasuna",
-   "visitante": "Villarreal",
-   "localId": 79,
-   "visitanteId": 94,
-   "escudoLocal": "https://crests.football-data.org/79.png",
-   "escudoVisitante": "https://crests.football-data.org/94.png",
-   "jornada": 17,
-   "estado": "FINISHED"
-  },
-  {
-   "id": "fd_564793",
-   "codigo": "PD",
-   "competicion": "LaLiga",
-   "inicio": 1797710400000,
-   "local": "Barça",
-   "visitante": "Real Sociedad",
-   "localId": 81,
-   "visitanteId": 92,
-   "escudoLocal": "https://crests.football-data.org/81.png",
-   "escudoVisitante": "https://crests.football-data.org/92.png",
-   "jornada": 17,
-   "estado": "IN_PLAY"
-  },
   {
    "id": "fd_564795",
    "codigo": "PD",
@@ -89,20 +33,6 @@
    "estado": "TIMED"
   },
   {
-   "id": "fd_564790",
-   "codigo": "PD",
-   "competicion": "LaLiga",
-   "inicio": 1797787800000,
-   "local": "Alavés",
-   "visitante": "Elche",
-   "localId": 263,
-   "visitanteId": 285,
-   "escudoLocal": "https://crests.football-data.org/263.png",
-   "escudoVisitante": "https://crests.football-data.org/285.png",
-   "jornada": 17,
-   "estado": "TIMED"
-  },
-  {
    "id": "fd_564789",
    "codigo": "PD",
    "competicion": "LaLiga",
@@ -113,6 +43,20 @@
    "visitanteId": 88,
    "escudoLocal": "https://crests.football-data.org/82.png",
    "escudoVisitante": "https://crests.football-data.org/88.png",
+   "jornada": 17,
+   "estado": "TIMED"
+  },
+  {
+   "id": "fd_564790",
+   "codigo": "PD",
+   "competicion": "LaLiga",
+   "inicio": 1797787800000,
+   "local": "Alavés",
+   "visitante": "Elche",
+   "localId": 263,
+   "visitanteId": 285,
+   "escudoLocal": "https://crests.football-data.org/263.png",
+   "escudoVisitante": "https://crests.football-data.org/285.png",
    "jornada": 17,
    "estado": "TIMED"
   },
