@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": 1797770295028,
+ "actualizado": 1797803203837,
  "fuente": "football-data.org",
  "fuenteWeb": "https://www.football-data.org",
  "partidos": [
@@ -16,7 +16,7 @@
    "escudoLocal": "https://crests.football-data.org/87.png",
    "escudoVisitante": "https://crests.football-data.org/84.png",
    "jornada": 17,
-   "estado": "TIMED"
+   "estado": "FINISHED"
   },
   {
    "id": "fd_564794",
@@ -30,21 +30,7 @@
    "escudoLocal": "https://crests.football-data.org/558.png",
    "escudoVisitante": "https://crests.football-data.org/78.png",
    "jornada": 17,
-   "estado": "TIMED"
-  },
-  {
-   "id": "fd_564790",
-   "codigo": "PD",
-   "competicion": "LaLiga",
-   "inicio": 1797787800000,
-   "local": "Alavés",
-   "visitante": "Elche",
-   "localId": 263,
-   "visitanteId": 285,
-   "escudoLocal": "https://crests.football-data.org/263.png",
-   "escudoVisitante": "https://crests.football-data.org/285.png",
-   "jornada": 17,
-   "estado": "TIMED"
+   "estado": "FINISHED"
   },
   {
    "id": "fd_564789",
@@ -58,7 +44,21 @@
    "escudoLocal": "https://crests.football-data.org/82.png",
    "escudoVisitante": "https://crests.football-data.org/88.png",
    "jornada": 17,
-   "estado": "TIMED"
+   "estado": "FINISHED"
+  },
+  {
+   "id": "fd_564790",
+   "codigo": "PD",
+   "competicion": "LaLiga",
+   "inicio": 1797787800000,
+   "local": "Alavés",
+   "visitante": "Elche",
+   "localId": 263,
+   "visitanteId": 285,
+   "escudoLocal": "https://crests.football-data.org/263.png",
+   "escudoVisitante": "https://crests.football-data.org/285.png",
+   "jornada": 17,
+   "estado": "FINISHED"
   },
   {
    "id": "fd_564796",
@@ -72,7 +72,7 @@
    "escudoLocal": "https://crests.football-data.org/560.png",
    "escudoVisitante": "https://crests.football-data.org/86.png",
    "jornada": 17,
-   "estado": "TIMED"
+   "estado": "IN_PLAY"
   },
   {
    "id": "fd_564788",
