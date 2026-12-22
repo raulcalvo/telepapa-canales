@@ -1,22 +1,7 @@
 {
  "version": 1,
- "actualizado": 1797868119918,
+ "actualizado": 1797900556563,
  "fuente": "football-data.org",
  "fuenteWeb": "https://www.football-data.org",
- "partidos": [
-  {
-   "id": "fd_564788",
-   "codigo": "PD",
-   "competicion": "LaLiga",
-   "inicio": 1797883200000,
-   "local": "Athletic",
-   "visitante": "Real Betis",
-   "localId": 77,
-   "visitanteId": 90,
-   "escudoLocal": "https://crests.football-data.org/77.png",
-   "escudoVisitante": "https://crests.football-data.org/90.png",
-   "jornada": 17,
-   "estado": "TIMED"
-  }
- ]
+ "partidos": []
 }
