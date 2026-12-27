@@ -1,7 +1,64 @@
 {
  "version": 1,
- "actualizado": 1798322671047,
+ "actualizado": 1798351281858,
  "fuente": "football-data.org",
  "fuenteWeb": "https://www.football-data.org",
- "partidos": []
+ "partidos": [
+  {
+   "id": "fd_564807",
+   "codigo": "PD",
+   "competicion": "LaLiga",
+   "inicio": 1798894800000,
+   "local": "Rayo Vallecano",
+   "visitante": "Atleti",
+   "localId": 87,
+   "visitanteId": 78,
+   "escudoLocal": "https://crests.football-data.org/87.png",
+   "escudoVisitante": "https://crests.football-data.org/78.png",
+   "jornada": 18,
+   "estado": "TIMED"
+  },
+  {
+   "id": "fd_564800",
+   "codigo": "PD",
+   "competicion": "LaLiga",
+   "inicio": 1798902900000,
+   "local": "Levante",
+   "visitante": "Valencia",
+   "localId": 88,
+   "visitanteId": 95,
+   "escudoLocal": "https://crests.football-data.org/88.png",
+   "escudoVisitante": "https://crests.football-data.org/95.png",
+   "jornada": 18,
+   "estado": "TIMED"
+  },
+  {
+   "id": "fd_564799",
+   "codigo": "PD",
+   "competicion": "LaLiga",
+   "inicio": 1798911000000,
+   "local": "Real Sociedad",
+   "visitante": "Osasuna",
+   "localId": 92,
+   "visitanteId": 79,
+   "escudoLocal": "https://crests.football-data.org/92.png",
+   "escudoVisitante": "https://crests.football-data.org/79.png",
+   "jornada": 18,
+   "estado": "TIMED"
+  },
+  {
+   "id": "fd_564805",
+   "codigo": "PD",
+   "competicion": "LaLiga",
+   "inicio": 1798920000000,
+   "local": "Espanyol",
+   "visitante": "Barça",
+   "localId": 80,
+   "visitanteId": 81,
+   "escudoLocal": "https://crests.football-data.org/80.png",
+   "escudoVisitante": "https://crests.football-data.org/81.png",
+   "jornada": 18,
+   "estado": "TIMED"
+  }
+ ]
 }
