@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": 1798497837332,
+ "actualizado": 1798529120622,
  "fuente": "football-data.org",
  "fuenteWeb": "https://www.football-data.org",
  "partidos": [
@@ -127,6 +127,20 @@
    "visitanteId": 560,
    "escudoLocal": "https://crests.football-data.org/558.png",
    "escudoVisitante": "https://crests.football-data.org/560.png",
+   "jornada": 18,
+   "estado": "TIMED"
+  },
+  {
+   "id": "fd_564803",
+   "codigo": "PD",
+   "competicion": "LaLiga",
+   "inicio": 1799092800000,
+   "local": "Real Betis",
+   "visitante": "Alavés",
+   "localId": 90,
+   "visitanteId": 263,
+   "escudoLocal": "https://crests.football-data.org/90.png",
+   "escudoVisitante": "https://crests.football-data.org/263.png",
    "jornada": 18,
    "estado": "TIMED"
   }
