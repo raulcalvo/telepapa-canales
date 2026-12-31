@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": 1798659840896,
+ "actualizado": 1798699941101,
  "fuente": "football-data.org",
  "fuenteWeb": "https://www.football-data.org",
  "partidos": [
@@ -89,20 +89,6 @@
    "estado": "TIMED"
   },
   {
-   "id": "fd_564801",
-   "codigo": "PD",
-   "competicion": "LaLiga",
-   "inicio": 1798997400000,
-   "local": "Santander",
-   "visitante": "Athletic",
-   "localId": 5335,
-   "visitanteId": 77,
-   "escudoLocal": "https://crests.football-data.org/5335.png",
-   "escudoVisitante": "https://crests.football-data.org/77.png",
-   "jornada": 18,
-   "estado": "TIMED"
-  },
-  {
    "id": "fd_564802",
    "codigo": "PD",
    "competicion": "LaLiga",
@@ -113,6 +99,20 @@
    "visitanteId": 285,
    "escudoLocal": "https://crests.football-data.org/84.png",
    "escudoVisitante": "https://crests.football-data.org/285.png",
+   "jornada": 18,
+   "estado": "TIMED"
+  },
+  {
+   "id": "fd_564801",
+   "codigo": "PD",
+   "competicion": "LaLiga",
+   "inicio": 1798997400000,
+   "local": "Santander",
+   "visitante": "Athletic",
+   "localId": 5335,
+   "visitanteId": 77,
+   "escudoLocal": "https://crests.football-data.org/5335.png",
+   "escudoVisitante": "https://crests.football-data.org/77.png",
    "jornada": 18,
    "estado": "TIMED"
   },
